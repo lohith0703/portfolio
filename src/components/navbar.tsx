@@ -52,7 +52,7 @@ export function Navbar() {
                             duration={500}
                             className="text-2xl font-bold font-mono tracking-tighter"
                         >
-                            LC.
+                            {initials}.
                         </ScrollLink>
                     </div>
 
