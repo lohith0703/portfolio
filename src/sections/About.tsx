@@ -19,7 +19,7 @@ export function About() {
                     >
                         <div className="aspect-[3427/4570] w-full overflow-hidden rounded-2xl bg-neutral-950 relative border border-white/[0.08] shadow-2xl">
                             <img
-                                src="/profile.jpg"
+                                src={`${import.meta.env.BASE_URL}profile.jpg`}
                                 alt="Profile"
                                 className="object-cover w-full h-full grayscale group-hover/profile:grayscale-0 group-hover/profile:scale-105 transition-all duration-700 ease-out"
                             />
