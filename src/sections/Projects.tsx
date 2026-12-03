@@ -39,7 +39,7 @@ export function Projects() {
                                     </div>
                                 </div>
                                 <CardTitle className="text-xl group-hover:text-primary transition-colors">{project.title}</CardTitle>
-                                <CardDescription className="mt-2 text-sm line-clamp-3 leading-relaxed">
+                                <CardDescription className="mt-2 text-sm leading-relaxed">
                                     {project.description}
                                 </CardDescription>
                             </CardHeader>
