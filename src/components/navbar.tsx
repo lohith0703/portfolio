@@ -17,6 +17,7 @@ const navItems = [
     { name: "Skills", to: "skills" },
     { name: "Experience", to: "experience" },
     { name: "Projects", to: "projects" },
+    { name: "Research", to: "publications" },
     { name: "Contact", to: "contact" },
 ]
 
@@ -57,8 +58,8 @@ export function Navbar() {
                     </div>
 
                     {/* Desktop Nav */}
-                    <div className="hidden md:block">
-                        <div className="ml-10 flex items-baseline space-x-8">
+                    <div className="hidden lg:block">
+                        <div className="ml-4 flex items-baseline space-x-2">
                             {navItems.map((item) => (
                                 <ScrollLink
                                     key={item.name}
@@ -75,7 +76,7 @@ export function Navbar() {
                     </div>
 
                     {/* Right Actions */}
-                    <div className="hidden md:flex items-center space-x-4">
+                    <div className="hidden lg:flex items-center space-x-4">
                         <div className="flex space-x-2">
                             <a href={personalDetails.socials.github} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors p-2">
                                 <Github size={20} />
@@ -88,7 +89,7 @@ export function Navbar() {
                     </div>
 
                     {/* Mobile Menu Button */}
-                    <div className="-mr-2 flex md:hidden space-x-2 items-center">
+                    <div className="-mr-2 flex lg:hidden space-x-2 items-center">
                         <ModeToggle />
                         <button
                             onClick={() => setIsOpen(!isOpen)}
