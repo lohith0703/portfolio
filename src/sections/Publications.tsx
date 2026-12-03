@@ -7,7 +7,7 @@ import { ExternalLink, FileText } from "lucide-react"
 
 export function Publications() {
     return (
-        <SectionWrapper id="publications" title="Publications">
+        <SectionWrapper id="publications" title="Research & Publications">
             <div className="mx-auto max-w-4xl">
                 {publications.map((pub, index) => (
                     <motion.div
